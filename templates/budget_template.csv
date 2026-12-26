@@ -1,0 +1,6 @@
+month,category,type,planned,actual,difference,notes
+2026-01,Salary,Income,0,0,=D2-E2,Sample row - replace amounts
+2026-01,Housing,Expense,0,0,=D3-E3,
+2026-01,Food,Expense,0,0,=D4-E4,
+2026-01,Transport,Expense,0,0,=D5-E5,
+2026-01,Savings,Transfer,0,0,=D6-E6,
