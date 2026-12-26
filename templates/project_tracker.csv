@@ -1,0 +1,3 @@
+project,task,owner,status,priority,start_date,due_date,percent_complete,notes
+Sample Project,Sample task one,Sample Owner,In Progress,High,2026-01-05,2026-01-12,50,Synthetic sample row
+Sample Project,Sample task two,Sample Owner,Not Started,Medium,2026-01-13,2026-01-20,0,
